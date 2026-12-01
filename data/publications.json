@@ -133,6 +133,24 @@
     "year": 2026,
     "status": "policy",
     "title": {
+      "fr": "Lettre ouverte – Présidentielle 2027 : plus de 1 000 scientifiques s’adressent aux médias français",
+      "en": "Lettre ouverte – Présidentielle 2027 : plus de 1 000 scientifiques s’adressent aux médias français"
+    },
+    "authors": "Expertises Climat",
+    "role": {
+      "fr": "Lettre ouverte aux médias français — cosignataire",
+      "en": "Open letter to the French media — co-signatory"
+    },
+    "venue": "Expertises Climat",
+    "doi": null,
+    "url": "https://expertisesclimat.fr/lettre-ouverte-a-moins-de-cinq-mois-de-la-presidentielle-plus-de-1-000-scientifiques-sadressent-aux-medias-francais/",
+    "pdf": "papers/ExpertisesClimat2026.pdf",
+    "supp": null
+  },
+  {
+    "year": 2026,
+    "status": "policy",
+    "title": {
       "fr": "The roles of marine biology in helping the ocean store carbon",
       "en": "The roles of marine biology in helping the ocean store carbon"
     },
