@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026",
+    "role": { "fr": "INTERVENANT", "en": "GUEST LECTURER" },
+    "title": {
+      "fr": "Élimination marine du CO₂ : promesses, limites et enjeux",
+      "en": "Marine carbon dioxide removal: promises, limits and stakes"
+    },
+    "venue": {
+      "fr": "ENS-PSL (Géosciences), École polytechnique & Sorbonne Université · Paris, FR · module de biogéochimie commun à trois masters · cours de niveau master",
+      "en": "ENS-PSL (Geosciences), École polytechnique & Sorbonne Université · Paris, FR · biogeochemistry module shared by three master's programmes · graduate-level class"
+    }
+  },
+  {
     "date": "2024",
     "role": { "fr": "CHARGÉ DE TD", "en": "TEACHING ASSISTANT" },
     "title": {
